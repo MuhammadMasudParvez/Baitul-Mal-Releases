@@ -1,11 +1,11 @@
 {
-  "versionName": "1.0.1",
-  "versionCode": 3,
+  "versionName": "1.0.2",
+  "versionCode": 4,
   "releaseDate": "2026-12-26",
   "minimumSupportedAndroidVersion": 24,
-  "apkDownloadUrl": "https://github.com/MuhammadMasudParvez/Baitul-Mal-Releases/releases/download/v1.0.1/Baitul-Mal-v1.0.1.apk",
+  "apkDownloadUrl": "https://github.com/MuhammadMasudParvez/Baitul-Mal-Releases/releases/download/v1.0.2/Baitul-Mal-v1.0.2.apk",
   "apkSize": "15.6 MB",
-  "sha256": "04a6878cff0b4137def4e478792b1592823c5cef76cf87f245029479d552f804",
-  "changelogBn": "অ্যাপের নিজস্ব আপডেট সুবিধা যুক্ত করা হয়েছে।",
-  "changelogEn": "Added secure in-app update system."
+  "sha256": "0c0870869eb17be0cc55adb2c1cc1fe0ad2f52a1c40938d7b719b604a83c92a1",
+  "changelogBn": "অ্যাপ আপডেট ব্যবস্থার কার্যকারিতা যাচাই।",
+  "changelogEn": "In-app update system verification."
 }
