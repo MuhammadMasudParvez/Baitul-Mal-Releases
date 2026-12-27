@@ -1,11 +1,11 @@
 {
-  "versionName": "1.0.4",
-  "versionCode": 6,
-  "releaseDate": "2026-12-26",
+  "versionName": "1.0.5",
+  "versionCode": 7,
+  "releaseDate": "2026-12-27",
   "minimumSupportedAndroidVersion": 24,
-  "apkDownloadUrl": "https://github.com/MuhammadMasudParvez/Baitul-Mal-Releases/releases/download/v1.0.4/Baitul-Mal-v1.0.4.apk",
+  "apkDownloadUrl": "https://github.com/MuhammadMasudParvez/Baitul-Mal-Releases/releases/download/v1.0.5/Baitul-Mal-v1.0.5.apk",
   "apkSize": "15.6 MB",
-  "sha256": "b66363b06e6bd1648c26679ca1f354a13e9f18a8ef4d762f7505870e42b68445",
-  "changelogBn": "স্বয়ংক্রিয় আপডেট বিজ্ঞপ্তি পরীক্ষা।",
-  "changelogEn": "Startup update notification verification."
+  "sha256": "392c26e8b3cd58800a4ceb422fa54abe076d5a9323ac902dde6fc1ae6de5b255",
+  "changelogBn": "• ইয়ানত রিমাইন্ডার মেসেজ আরও সুন্দর ও সহজবোধ্য করা হয়েছে। • মাসভিত্তিক বকেয়া ইয়ানতের বিবরণ উন্নত করা হয়েছে। • চারটি সংগঠনের পূর্ণাঙ্গ নাম যুক্ত করা হয়েছে। • মেসেজ, রসিদ, PDF ও Excel রিপোর্টে সংগঠনের নাম সংশোধন করা হয়েছে।",
+  "changelogEn": "• Improved Yianat reminder messages. • Enhanced month-wise outstanding details. • Standardized official names for all four organizations. • Updated organization names in messages, receipts, PDF reports and Excel exports."
 }
