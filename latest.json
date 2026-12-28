@@ -1,11 +1,11 @@
 {
-  "versionName": "1.0.5",
-  "versionCode": 7,
-  "releaseDate": "2026-12-27",
+  "versionName": "1.1.0",
+  "versionCode": 8,
+  "releaseDate": "2026-12-28",
   "minimumSupportedAndroidVersion": 24,
-  "apkDownloadUrl": "https://github.com/MuhammadMasudParvez/Baitul-Mal-Releases/releases/download/v1.0.5/Baitul-Mal-v1.0.5.apk",
+  "apkDownloadUrl": "https://github.com/MuhammadMasudParvez/Baitul-Mal-Releases/releases/download/v1.1.0/Baitul-Mal-v1.1.0.apk",
   "apkSize": "15.6 MB",
-  "sha256": "392c26e8b3cd58800a4ceb422fa54abe076d5a9323ac902dde6fc1ae6de5b255",
-  "changelogBn": "• ইয়ানত রিমাইন্ডার মেসেজ আরও সুন্দর ও সহজবোধ্য করা হয়েছে। • মাসভিত্তিক বকেয়া ইয়ানতের বিবরণ উন্নত করা হয়েছে। • চারটি সংগঠনের পূর্ণাঙ্গ নাম যুক্ত করা হয়েছে। • মেসেজ, রসিদ, PDF ও Excel রিপোর্টে সংগঠনের নাম সংশোধন করা হয়েছে।",
-  "changelogEn": "• Improved Yianat reminder messages. • Enhanced month-wise outstanding details. • Standardized official names for all four organizations. • Updated organization names in messages, receipts, PDF reports and Excel exports."
+  "sha256": "aae261e4936fac0df3f1ebd0864ae2b08224cb49296ae377200fcce287d5eec1",
+  "changelogBn": "নতুন কী থাকছে:  • নতুন ব্যবহারকারীদের জন্য সহজ ও উন্নত সেটআপ ব্যবস্থা। • Google অ্যাকাউন্ট অথবা গেস্ট হিসেবে অ্যাপ ব্যবহারের সুবিধা। • পুরোনো ব্যবহারকারীদের Google দিয়ে প্রবেশের পর আগের সংরক্ষিত সেটআপ ও হিসাব স্বয়ংক্রিয়ভাবে ফিরিয়ে আনার সুবিধা। • ধাপে ধাপে অ্যাপ ব্যবহার শেখার জন্য ইন্টার‌্যাক্টিভ লাইভ টিউটোরিয়াল। • ২০টি গুরুত্বপূর্ণ বিষয় হাতে-কলমে শেখার সুবিধা। • আসল হিসাবের কোনো পরিবর্তন ছাড়াই অনুশীলনের জন্য নিরাপদ প্র্যাকটিস মোড। • সেটিংস থেকে যেকোনো সময় পুনরায় টিউটোরিয়াল চালুর সুবিধা। • দাতা মুছে ফেলা ও আর্কাইভ করার নিরাপদ ব্যবস্থা। • সমস্ত স্থানীয় ডাটা মুছে নতুন করে অ্যাপ সেটআপ করার সুবিধা। • ভুলবশত ডাটা মুছে ফেলা প্রতিরোধে DELETE লিখে নিশ্চিতকরণ ও PIN যাচাইয়ের ব্যবস্থা। • ডাটা মুছে ফেলার আগে ব্যাকআপ নেওয়ার সুবিধা। • অ্যাপ রিসেট করার পরও Google Drive-এ সংরক্ষিত ব্যাকআপ সুরক্ষিত রাখার ব্যবস্থা।",
+  "changelogEn": "What's New:  • Simplified onboarding and first-time setup. • Continue with Google or use the app as a guest. • Automatic restoration of previously backed-up settings and financial data for returning Google users. • Interactive, step-by-step guided tutorial. • Hands-on learning across 20 essential topics. • Secure practice mode that keeps real financial records untouched. • Replay the tutorial anytime from Settings. • Safe donor deletion and archiving. • Full local data reset and fresh setup. • Typed DELETE confirmation and PIN verification to prevent accidental data loss. • Backup options before resetting local data. • Google Drive backups remain protected during local data reset."
 }
