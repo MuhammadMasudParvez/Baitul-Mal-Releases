@@ -1,11 +1,11 @@
 {
-  "versionName": "1.1.0",
-  "versionCode": 8,
-  "releaseDate": "2026-12-28",
+  "versionName": "1.1.1",
+  "versionCode": 9,
+  "releaseDate": "2026-12-31",
   "minimumSupportedAndroidVersion": 24,
-  "apkDownloadUrl": "https://github.com/MuhammadMasudParvez/Baitul-Mal-Releases/releases/download/v1.1.0/Baitul-Mal-v1.1.0.apk",
+  "apkDownloadUrl": "https://github.com/MuhammadMasudParvez/Baitul-Mal-Releases/releases/download/v1.1.1/Baitul-Mal-v1.1.1.apk",
   "apkSize": "15.6 MB",
-  "sha256": "aae261e4936fac0df3f1ebd0864ae2b08224cb49296ae377200fcce287d5eec1",
-  "changelogBn": "নতুন কী থাকছে:  • নতুন ব্যবহারকারীদের জন্য সহজ ও উন্নত সেটআপ ব্যবস্থা। • Google অ্যাকাউন্ট অথবা গেস্ট হিসেবে অ্যাপ ব্যবহারের সুবিধা। • পুরোনো ব্যবহারকারীদের Google দিয়ে প্রবেশের পর আগের সংরক্ষিত সেটআপ ও হিসাব স্বয়ংক্রিয়ভাবে ফিরিয়ে আনার সুবিধা। • ধাপে ধাপে অ্যাপ ব্যবহার শেখার জন্য ইন্টার‌্যাক্টিভ লাইভ টিউটোরিয়াল। • ২০টি গুরুত্বপূর্ণ বিষয় হাতে-কলমে শেখার সুবিধা। • আসল হিসাবের কোনো পরিবর্তন ছাড়াই অনুশীলনের জন্য নিরাপদ প্র্যাকটিস মোড। • সেটিংস থেকে যেকোনো সময় পুনরায় টিউটোরিয়াল চালুর সুবিধা। • দাতা মুছে ফেলা ও আর্কাইভ করার নিরাপদ ব্যবস্থা। • সমস্ত স্থানীয় ডাটা মুছে নতুন করে অ্যাপ সেটআপ করার সুবিধা। • ভুলবশত ডাটা মুছে ফেলা প্রতিরোধে DELETE লিখে নিশ্চিতকরণ ও PIN যাচাইয়ের ব্যবস্থা। • ডাটা মুছে ফেলার আগে ব্যাকআপ নেওয়ার সুবিধা। • অ্যাপ রিসেট করার পরও Google Drive-এ সংরক্ষিত ব্যাকআপ সুরক্ষিত রাখার ব্যবস্থা।",
-  "changelogEn": "What's New:  • Simplified onboarding and first-time setup. • Continue with Google or use the app as a guest. • Automatic restoration of previously backed-up settings and financial data for returning Google users. • Interactive, step-by-step guided tutorial. • Hands-on learning across 20 essential topics. • Secure practice mode that keeps real financial records untouched. • Replay the tutorial anytime from Settings. • Safe donor deletion and archiving. • Full local data reset and fresh setup. • Typed DELETE confirmation and PIN verification to prevent accidental data loss. • Backup options before resetting local data. • Google Drive backups remain protected during local data reset."
+  "sha256": "b93eedefb0c47a11b1e18fb52ce31a957b23392d39d23109d48676c5eafd003b",
+  "changelogBn": "## দাতা ব্যবস্থাপনা • একজন দাতাকে আলাদাভাবে মুছে ফেলার সুবিধা। • দাতা আর্কাইভ ও পুনরায় সক্রিয় করার সুবিধা। • আর্কাইভকৃত দাতাদের আলাদা তালিকা।  ## সহজ টিউটোরিয়াল • ২০টি ধাপের পরিবর্তে মাত্র ৬টি সহজ ধাপ। • সংক্ষিপ্ত ও সহজবোধ্য নির্দেশনা। • টিউটোরিয়ালের ডিজাইন ও অবস্থান উন্নত করা হয়েছে। • কীবোর্ড ও নেভিগেশনের সমস্যা সংশোধন।  ## অ্যাপ আপডেট • নতুন পরিবর্তনসমূহ ক্যাটাগরি অনুযায়ী সুন্দরভাবে প্রদর্শন। • পৃথক শিরোনাম, আইকন ও বুলেট পয়েন্ট। • দীর্ঘ আপডেট বিবরণ স্ক্রল করার সুবিধা। • আপডেট পপআপের ডিজাইন উন্নত করা হয়েছে।",
+  "changelogEn": "## Donor Management • Individual donor deletion. • Donor archiving and reactivation. • Dedicated archived donors list.  ## Simplified Tutorial • Reduced the tutorial from 20 to 6 essential steps. • Shorter and clearer instructions. • Improved tutorial layout and positioning. • Fixed keyboard and navigation issues.  ## App Updates • Categorized release notes presentation. • Dedicated headings, icons and bullet points. • Independently scrollable release notes. • Improved update popup design."
 }
